@@ -1,0 +1,17 @@
+[
+  {
+    "identifiant": "responsable",
+    "nom": "Responsable maintenance",
+    "role": "responsable"
+  },
+  {
+    "identifiant": "technicien",
+    "nom": "Technicien E1",
+    "role": "technicien"
+  },
+  {
+    "identifiant": "chef",
+    "nom": "Chef d'équipe",
+    "role": "chef"
+  }
+]

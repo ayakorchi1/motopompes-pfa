@@ -1,0 +1,49 @@
+[server]
+enableStaticServing = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# Fond clair et neutre : le rouge et l'orange sont réservés aux alarmes,
+# comme sur les écrans de supervision industrielle (norme ISA-101).
+[theme]
+base = "light"
+primaryColor = "#1d5c7a"
+backgroundColor = "#eef1f2"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1a252b"
+borderColor = "#c3cbcf"
+baseRadius = "3px"
+buttonRadius = "3px"
+showWidgetBorder = true
+font = "Barlow"
+headingFont = "Barlow"
+baseFontSize = 15
+
+[theme.sidebar]
+backgroundColor = "#17303d"
+secondaryBackgroundColor = "#24434f"
+textColor = "#e3eaed"
+borderColor = "#17303d"
+primaryColor = "#8fc1d6"
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/barlow-latin-400-normal.woff2"
+weight = 400
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/barlow-latin-500-normal.woff2"
+weight = 500
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/barlow-latin-600-normal.woff2"
+weight = 600
+[[theme.fontFaces]]
+family = "Barlow Condensed"
+url = "app/static/barlow-condensed-latin-600-normal.woff2"
+weight = 600

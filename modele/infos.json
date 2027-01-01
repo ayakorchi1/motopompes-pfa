@@ -1,0 +1,59 @@
+{
+ "classes": [
+  "Normal",
+  "TWF",
+  "HDF",
+  "PWF",
+  "OSF",
+  "RNF"
+ ],
+ "colonnes": [
+  "Type",
+  "Air_temp_K",
+  "Process_temp_K",
+  "Vitesse_rpm",
+  "Torque_Nm",
+  "Tool_wear_min",
+  "DeltaT_K",
+  "Puissance_W",
+  "Fatigue"
+ ],
+ "precision": {
+  "Normal": 0.996,
+  "TWF": 0.074,
+  "HDF": 0.907,
+  "PWF": 0.944,
+  "OSF": 0.841,
+  "RNF": 0.003
+ },
+ "rappel": {
+  "Normal": 0.949,
+  "TWF": 0.654,
+  "HDF": 1.0,
+  "PWF": 0.965,
+  "OSF": 0.98,
+  "RNF": 0.018
+ },
+ "min": {
+  "Type": 0.0,
+  "Air_temp_K": 295.3,
+  "Process_temp_K": 305.7,
+  "Vitesse_rpm": 1168.0,
+  "Torque_Nm": 3.8,
+  "Tool_wear_min": 0.0,
+  "DeltaT_K": 7.599999999999966,
+  "Puissance_W": 1148.4406104462846,
+  "Fatigue": 0.0
+ },
+ "max": {
+  "Type": 2.0,
+  "Air_temp_K": 304.5,
+  "Process_temp_K": 313.8,
+  "Vitesse_rpm": 2886.0,
+  "Torque_Nm": 76.6,
+  "Tool_wear_min": 251.0,
+  "DeltaT_K": 12.100000000000023,
+  "Puissance_W": 10112.074657570729,
+  "Fatigue": 14040.0
+ }
+}

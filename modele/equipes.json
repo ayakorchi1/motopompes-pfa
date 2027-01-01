@@ -1,0 +1,7 @@
+[
+  {"nom": "Équipe pièces d'usure", "role": "Mécaniciens : roue et pièces de rechange", "membres": ["Technicien M1", "Technicien M2"], "pannes": {"TWF": "Technicien M1"}},
+  {"nom": "Équipe refroidissement", "role": "Électriciens : moteur et ventilation", "membres": ["Technicien E1", "Technicien E2"], "pannes": {"HDF": "Technicien E1"}},
+  {"nom": "Équipe alimentation", "role": "Électriciens : tension, variateur, protections", "membres": ["Technicien E3", "Technicien E4"], "pannes": {"PWF": "Technicien E3"}},
+  {"nom": "Équipe mécanique et conduite", "role": "Mécaniciens, avec la conduite pour la pulpe", "membres": ["Technicien M3", "Opérateur C1"], "pannes": {"OSF": ""}},
+  {"nom": "Équipe inspection", "role": "Inspection générale", "membres": ["Technicien I1"], "pannes": {"RNF": ""}}
+]

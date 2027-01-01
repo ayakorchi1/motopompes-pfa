@@ -1,0 +1,17 @@
+{
+  "responsable": {
+    "nom": "Responsable maintenance",
+    "pages": ["tableau_de_bord", "pompes", "interventions", "pannes", "equipes", "powerbi"],
+    "actions": []
+  },
+  "technicien": {
+    "nom": "Technicien",
+    "pages": ["tableau_de_bord", "pompes", "interventions", "pannes", "equipes", "diagnostic", "fichier"],
+    "actions": ["intervenir", "saisir"]
+  },
+  "chef": {
+    "nom": "Chef d'équipe",
+    "pages": ["tableau_de_bord", "pompes", "interventions", "pannes", "equipes", "powerbi", "diagnostic", "fichier", "parc", "fiabilite", "comptes"],
+    "actions": ["intervenir", "saisir", "confier", "parc", "comptes"]
+  }
+}
