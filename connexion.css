@@ -1,0 +1,40 @@
+/* L'écran de connexion : illustration à gauche (58 %), formulaire à droite. Chargé seulement sur cet écran. */
+.stApp { background:#f7fafd; }
+.stMainBlockContainer { max-width:none; min-height:100vh; padding:2rem 2.5rem 2rem calc(58vw + 2.5rem); display:flex; flex-direction:column; justify-content:center; }
+.stMainBlockContainer > div { flex:none; }
+.st-key-acces { max-width:470px; margin:0 auto; position:relative; gap:1.5rem; }
+
+/* Panneau de gauche */
+.vitrine { position:fixed; inset:0 auto 0 0; width:58vw; background:#0a2744; color:#fff; overflow:hidden; display:flex; flex-direction:column; }
+.vitrine .photo { flex:1; min-height:0; background:url("app/static/connexion.jpg") 50% 78%/cover; position:relative; }
+.vitrine .photo::after { content:""; position:absolute; inset:0; background:linear-gradient(#0a27441a 0 74%,#0a2744 99%); }
+.vitrine .marque { position:absolute; z-index:1; left:8%; top:8.5%; display:flex; align-items:center; gap:1.4rem; }
+.vitrine .marque img { width:104px; }
+.vitrine .marque b { display:block; font-weight:600; font-size:2.05rem; line-height:1.16; }
+.vitrine .marque span { display:block; margin-top:.55rem; font-size:1.1rem; color:#dbe8f0; } .vitrine .marque i { font-style:normal; color:#37c3d6; padding:0 .4rem; }
+.vitrine .atouts { display:grid; grid-template-columns:repeat(4,1fr); padding:.4rem 5% 2.1rem; text-align:center; font-size:.98rem; line-height:1.45; color:#c9d9e4; }
+.vitrine .atouts div { padding:0 .5rem; border-left:1px solid #1d6a86; } .vitrine .atouts div:first-child { border:0; }
+.vitrine .atouts img { height:32px; display:block; margin:0 auto .55rem; } .vitrine .atouts b { display:block; color:#fff; font-weight:600; }
+.vitrine .devise { border-top:1px solid #1b5873; padding:1rem 7%; display:flex; align-items:center; gap:.9rem; color:#c9d9e4; font-size:.98rem; } .vitrine .devise img { height:30px; }
+
+/* Partie droite */
+.formes { position:fixed; inset:0 0 0 58vw; overflow:hidden; pointer-events:none; } .formes i { position:absolute; border-radius:50%; background:#e9f1fa; }
+.formes i:first-child { width:24vw; height:24vw; right:-10vw; top:-11vw; } .formes i:last-child { width:34vw; height:30vw; right:-17vw; bottom:-17vw; }
+.accueil { text-align:center; color:#0c2747; } .accueil img { width:88px; margin:0 auto .9rem; display:block; }
+.accueil h1 { font-size:1.9rem; font-weight:600; line-height:1.2; margin:0; padding:0; color:#0c2747; } .accueil p { margin:.55rem 0 0; font-size:1.06rem; color:#3b5670; }
+.st-key-carte { background:#fff; border:0; border-radius:10px; box-shadow:0 6px 28px #0c274714; padding:1.7rem 1.8rem 1.2rem; }
+.st-key-carte [data-testid="stForm"] { padding:0; background:none; }
+.st-key-carte [data-testid="InputInstructions"] { display:none; }
+.st-key-carte label p { display:flex; align-items:center; font-weight:600; color:#0c2747; font-size:1rem; } .st-key-carte label [role="img"] { font-size:1.4rem !important; margin-right:.35rem; font-variation-settings:"FILL" 1; }
+.st-key-carte [data-testid="stTextInputRootElement"] { border-radius:6px; height:2.9rem; } .st-key-carte input::placeholder { color:#66788a; }
+.st-key-carte [data-testid="stFormSubmitButton"] button { background:#00708f; border-color:#00708f; border-radius:6px; min-height:3.1rem; margin-top:.5rem; }
+.st-key-carte [data-testid="stFormSubmitButton"] button:hover { background:#005a74; }
+.st-key-carte [data-testid="stFormSubmitButton"] p { font-weight:600; font-size:1.05rem; }
+.st-key-oubli { align-items:center; } .st-key-oubli button { color:#00708f; }
+
+@media (max-height:760px) { .vitrine .atouts { padding-bottom:1.2rem; } .vitrine .devise { padding:.6rem 7%; } }
+@media (max-width:1150px) { .vitrine .marque img { width:76px; } .vitrine .marque b { font-size:1.6rem; } .vitrine .atouts { font-size:.86rem; } }
+@media (max-width:860px) {   /* téléphone : l'illustration passe en bandeau, au-dessus du formulaire */
+  .stMainBlockContainer { padding:1.2rem; justify-content:flex-start; }
+  .vitrine { position:relative; width:100%; height:28vh; border-radius:10px; } .vitrine .marque, .vitrine .atouts, .vitrine .devise, .formes { display:none; }
+}
